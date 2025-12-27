@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player UI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#e5e7eb; /* light grey */
+}
+
+/* Main container */
+.container{
+    width:720px;
+    height:420px;
+    display:flex;
+    background:#f9fafb;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+/* Playlist */
+.playlist{
+    width:220px;
+    background:#1e293b; /* navy blue */
+    color:white;
+    padding:20px;
+}
+
+.playlist h3{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.song-item{
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:10px;
+    cursor:pointer;
+    background:#334155; /* charcoal navy */
+}
+
+.song-item:hover{
+    background:#475569;
+}
+
+/* Player section */
+.player{
+    flex:1;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Album art */
+.album-art{
+    width:220px;
+    height:220px;
+    border-radius:18px;
+    background:url("https://via.placeholder.com/220/1e293b/ffffff") center/cover no-repeat;
+    box-shadow:0 8px 18px rgba(0,0,0,0.3);
+    margin-bottom:15px;
+}
+
+/* Song info */
+.song-info h2{
+    font-size:22px;
+    color:#1e293b;
+}
+
+.song-info p{
+    font-size:14px;
+    color:#4b5563;
+    margin-bottom:15px;
+}
+
+/* Controls */
+.controls{
+    width:60%;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.controls button{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border:none;
+    background:#1e293b;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.controls button:hover{
+    background:#334155;
+}
+
+/* Progress bar */
+.progress-bar{
+    width:80%;
+    height:8px;
+    background:#d1d5db;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:8px;
+}
+
+.progress{
+    width:45%;
+    height:100%;
+    background:#1e293b;
+}
+
+/* Time */
+.time{
+    width:80%;
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:#6b7280;
+    margin-bottom:15px;
+}
+
+/* Volume */
+.volume{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.volume input{
+    width:150px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Playlist -->
+    <div class="playlist">
+        <h3>Playlist</h3>
+        <div class="song-item">Night Drive</div>
+        <div class="song-item">Ocean Blue</div>
+        <div class="song-item">Midnight Beats</div>
+        <div class="song-item">Calm Waves</div>
+    </div>
+
+    <!-- Player -->
+    <div class="player">
+        <div class="album-art"></div>
+
+        <div class="song-info">
+            <h2>Night Drive</h2>
+            <p>Unknown Artist</p>
+        </div>
+
+        <div class="controls">
+            <button>&laquo;</button>
+            <button>&#9654;</button>
+            <button>&raquo;</button>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+
+        <div class="time">
+            <span>1:15</span>
+            <span>3:40</span>
+        </div>
+
+        <div class="volume">
+            <span>🔊</span>
+            <input type="range" min="0" max="100">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
